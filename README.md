@@ -7,7 +7,7 @@
   - 👯 I’m looking to collaborate on YOur Company
   - 🤔 I’m looking for Full Stack Developer Position
 
-    [![My Skills](https://skillicons.dev/icons?i=js,html,css,javascript,react)](https://skillicons.dev)
+    [![My Skills](https://skillicons.dev/icons?i=js,html,css,react,node,express,mongodb,tailwindcss)](https://skillicons.dev)
 
 
 <!--
