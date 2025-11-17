@@ -1,13 +1,13 @@
 ## Hi there 👋
 
-### Hi 👋, I'm Al Nafeel
+# Hi 👋, I'm Al Nafeel
 
   - 🔭 I’m currently working on Full Stack Development
   - 🌱 I’m currently learning Typescript
   - 👯 I’m looking to collaborate on YOur Company
   - 🤔 I’m looking for Full Stack Developer Position
 
-    [![My Skills](https://skillicons.dev/icons?i=js,html,css,python)](https://skillicons.dev)
+    [![My Skills](https://skillicons.dev/icons?i=js,html,css,javascript,react)](https://skillicons.dev)
 
 
 <!--
